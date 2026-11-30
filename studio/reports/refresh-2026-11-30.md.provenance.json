@@ -1,0 +1,12 @@
+{
+  "artifact": "studio/reports/refresh-2026-11-30.md",
+  "artifact_sha256": "a9e3a376cb493192aa3bb36493a8f11f6bc0309fcab47faf74f1da0baa86c2da",
+  "generated_by": "forensic-studio",
+  "loop": "studio-refresh",
+  "model": "none-deterministic",
+  "git_sha": "9dab93b3d5ad9cb3bb156a8d48ef78989c8f38a5",
+  "generated_utc": "2026-11-30T02:19:22+00:00",
+  "inputs": [],
+  "posture": "internal-only",
+  "disclaimer": "machine-generated, unreviewed \u2014 reproducible computation, not a verified claim or accusation. Report probability, not a verdict."
+}
