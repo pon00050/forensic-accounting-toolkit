@@ -63,3 +63,4 @@ Machine-appended by Studio workflows. Newest at bottom.
 | 2026-12-17T02:07:50Z | studio-maintain | doc-count-sync | ok | doc-count-sync: ECOSYSTEM.md already matches CLAUDE.md (no drift) |
 | 2026-12-21T00:01:07Z | studio-refresh | smoke | ok | plumbing verified |
 | 2026-12-24T02:20:05Z | studio-maintain | doc-count-sync | ok | doc-count-sync: ECOSYSTEM.md already matches CLAUDE.md (no drift) |
+| 2026-12-28T00:24:31Z | studio-refresh | smoke | ok | plumbing verified |
